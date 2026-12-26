@@ -14,9 +14,9 @@
 | --- | --- | --- | --- |
 | **NIST** | National Institute of Standards and Technology<br>美國國家標準與技術研究院 | 美國的標準機構，考題很常引用它的文件，編號多半是 SP 800 開頭 | [NIST](https://www.nist.gov/) |
 | **ISO** | International Organization for Standardization<br>國際標準組織 | 訂國際標準的組織，27001 是資安管理的編號 | [ISO](https://www.iso.org/) |
-| **SLE** | Single Loss Expectancy<br>單次預期損失 | 出事一次會賠多少 | [NIST SP 800-30](https://csrc.nist.gov/pubs/sp/800/30/r1/final) |
-| **ARO** | Annualized Rate of Occurrence<br>年發生率 | 平均一年發生幾次，可以是小數 | [NIST SP 800-30](https://csrc.nist.gov/pubs/sp/800/30/r1/final) |
-| **ALE** | Annualized Loss Expectancy<br>年度預期損失 | 平均每年會賠多少，等於 SLE 乘 ARO | [NIST SP 800-30](https://csrc.nist.gov/pubs/sp/800/30/r1/final) |
+| **SLE** | Single Loss Expectancy<br>單次預期損失 | 出事一次會賠多少 | [NIST 詞彙表（ALE）](https://csrc.nist.gov/glossary/term/annualized_loss_expectancy) |
+| **ARO** | Annualized Rate of Occurrence<br>年發生率 | 平均一年發生幾次，可以是小數 | [NIST 詞彙表（ALE）](https://csrc.nist.gov/glossary/term/annualized_loss_expectancy) |
+| **ALE** | Annualized Loss Expectancy<br>年度預期損失 | 平均每年會賠多少，等於 SLE 乘 ARO | [NIST 詞彙表（ALE）](https://csrc.nist.gov/glossary/term/annualized_loss_expectancy) |
 | **CSF** | Cybersecurity Framework<br>網路安全框架 | NIST 出的六大功能框架，幫公司盤點資安做到哪裡 | [NIST CSF](https://www.nist.gov/cyberframework) |
 | **RMF** | Risk Management Framework<br>風險管理框架 | NIST 的七步驟風險管理流程 | [NIST RMF](https://csrc.nist.gov/projects/risk-management) |
 | **BCP** | Business Continuity Plan<br>營運持續計畫 | 出事時業務怎麼不中斷 | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/business_continuity_plan) |

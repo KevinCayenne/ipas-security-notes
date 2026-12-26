@@ -28,7 +28,7 @@
 | **STIX** | Structured Threat Information eXpression<br>結構化威脅資訊表達 | 情資的共同寫法 | [OASIS](https://oasis-open.github.io/cti-documentation/) |
 | **TAXII** | Trusted Automated eXchange of Intelligence Information<br>可信自動化情資交換 | 傳送情資的協定 | [OASIS](https://oasis-open.github.io/cti-documentation/) |
 | **MTTD** | Mean Time to Detect<br>平均偵測時間 | 平均多久才發現被打 | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/mean_time_to_detect) |
-| **MTTR** | Mean Time to Respond / Recover<br>平均回應或修復時間 | 發現後平均多久處理好 | [NIST SP 800-61](https://csrc.nist.gov/pubs/sp/800/61/r3/final) |
+| **MTTR** | Mean Time to Respond / Recover<br>平均回應或修復時間 | 發現後平均多久處理好 | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/mean_time_to_recovery) |
 | **BAS** | Breach and Attack Simulation<br>入侵與攻擊模擬 | 用工具自動、安全地模擬攻擊，檢查防護有沒有效 | [MITRE ATT&CK](https://attack.mitre.org/) |
 
 ## 縱深防禦

@@ -45,9 +45,9 @@ EDR ~ Endpoint Detection and Response ~ 端點偵測與回應 ~ 裝在電腦上�
 DLP ~ Data Loss Prevention ~ 資料外洩防護 ~ 看內容，擋下機密資料被傳出去 ~ NIST 詞彙表 ~ https://csrc.nist.gov/glossary/term/data_loss_prevention ~ 2,4,7
 DDoS ~ Distributed Denial of Service ~ 分散式阻斷服務攻擊 ~ 用很多台機器同時灌爆你的網站 ~ NIST 詞彙表 ~ https://csrc.nist.gov/glossary/term/distributed_denial_of_service ~ 2,7
 關鍵基礎設施 ~ Critical Infrastructure ~ 關鍵基礎設施 ~ 停了會影響國家或民生的系統，例如電、水、通訊、銀行 ~ 資安法第 3 條 ~ https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297 ~ 2
-SLE ~ Single Loss Expectancy ~ 單次預期損失 ~ 出事一次會賠多少 ~ NIST SP 800-30 ~ https://csrc.nist.gov/pubs/sp/800/30/r1/final ~ 3
-ARO ~ Annualized Rate of Occurrence ~ 年發生率 ~ 平均一年發生幾次，可以是小數 ~ NIST SP 800-30 ~ https://csrc.nist.gov/pubs/sp/800/30/r1/final ~ 3
-ALE ~ Annualized Loss Expectancy ~ 年度預期損失 ~ 平均每年會賠多少，等於 SLE 乘 ARO ~ NIST SP 800-30 ~ https://csrc.nist.gov/pubs/sp/800/30/r1/final ~ 3
+SLE ~ Single Loss Expectancy ~ 單次預期損失 ~ 出事一次會賠多少 ~ NIST 詞彙表（ALE） ~ https://csrc.nist.gov/glossary/term/annualized_loss_expectancy ~ 3
+ARO ~ Annualized Rate of Occurrence ~ 年發生率 ~ 平均一年發生幾次，可以是小數 ~ NIST 詞彙表（ALE） ~ https://csrc.nist.gov/glossary/term/annualized_loss_expectancy ~ 3
+ALE ~ Annualized Loss Expectancy ~ 年度預期損失 ~ 平均每年會賠多少，等於 SLE 乘 ARO ~ NIST 詞彙表（ALE） ~ https://csrc.nist.gov/glossary/term/annualized_loss_expectancy ~ 3
 CSF ~ Cybersecurity Framework ~ 網路安全框架 ~ NIST 出的六大功能框架，幫公司盤點資安做到哪裡 ~ NIST CSF ~ https://www.nist.gov/cyberframework ~ 3,4,6
 RMF ~ Risk Management Framework ~ 風險管理框架 ~ NIST 的七步驟風險管理流程 ~ NIST RMF ~ https://csrc.nist.gov/projects/risk-management ~ 3,4
 BCP ~ Business Continuity Plan ~ 營運持續計畫 ~ 出事時業務怎麼不中斷 ~ NIST 詞彙表 ~ https://csrc.nist.gov/glossary/term/business_continuity_plan ~ 3
@@ -90,7 +90,7 @@ TLP ~ Traffic Light Protocol ~ 燈號協定 ~ 用紅黃綠標示情資可以分�
 STIX ~ Structured Threat Information eXpression ~ 結構化威脅資訊表達 ~ 情資的共同寫法 ~ OASIS ~ https://oasis-open.github.io/cti-documentation/ ~ 6
 TAXII ~ Trusted Automated eXchange of Intelligence Information ~ 可信自動化情資交換 ~ 傳送情資的協定 ~ OASIS ~ https://oasis-open.github.io/cti-documentation/ ~ 6
 MTTD ~ Mean Time to Detect ~ 平均偵測時間 ~ 平均多久才發現被打 ~ NIST 詞彙表 ~ https://csrc.nist.gov/glossary/term/mean_time_to_detect ~ 6
-MTTR ~ Mean Time to Respond / Recover ~ 平均回應或修復時間 ~ 發現後平均多久處理好 ~ NIST SP 800-61 ~ https://csrc.nist.gov/pubs/sp/800/61/r3/final ~ 6
+MTTR ~ Mean Time to Respond / Recover ~ 平均回應或修復時間 ~ 發現後平均多久處理好 ~ NIST 詞彙表 ~ https://csrc.nist.gov/glossary/term/mean_time_to_recovery ~ 6
 BAS ~ Breach and Attack Simulation ~ 入侵與攻擊模擬 ~ 用工具自動、安全地模擬攻擊，檢查防護有沒有效 ~ MITRE ATT&CK ~ https://attack.mitre.org/ ~ 6,11
 WAF ~ Web Application Firewall ~ 網頁應用防火牆 ~ 看懂 HTTP 內容，擋 SQL 注入和 XSS ~ NIST 詞彙表 ~ https://csrc.nist.gov/glossary/term/web_application_firewall ~ 7,8
 IDS ~ Intrusion Detection System ~ 入侵偵測系統 ~ 發現攻擊會告警，但不會擋 ~ NIST 詞彙表 ~ https://csrc.nist.gov/glossary/term/intrusion_detection_system ~ 7

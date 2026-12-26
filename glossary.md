@@ -14,9 +14,9 @@
 | <a id="t-agent"></a>**Agent** | AI Agent<br>AI 代理 | 會自己呼叫工具做事的 AI，不只是聊天 | [4](planning/04-ai-security.md) | [OWASP 代理十大風險](https://genai.owasp.org/top-10-for-agentic-applications-2026/) |
 | <a id="t-ai-gateway"></a>**AI Gateway** | AI Gateway<br>AI 閘道 | 擋在 AI 服務前面，負責驗證、限流、過濾 | [4](planning/04-ai-security.md) | [OWASP GenAI](https://genai.owasp.org/) |
 | <a id="t-aitm"></a>**AitM** | Adversary-in-the-Middle<br>中間人攻擊 | 站在你和真網站中間，連驗證碼一起偷 | [9](defense/09-attacks-malware-analysis.md) | [ATT&CK T1557](https://attack.mitre.org/techniques/T1557/) |
-| <a id="t-ale"></a>**ALE** | Annualized Loss Expectancy<br>年度預期損失 | 平均每年會賠多少，等於 SLE 乘 ARO | [3](planning/03-risk-and-continuity.md) | [NIST SP 800-30](https://csrc.nist.gov/pubs/sp/800/30/r1/final) |
+| <a id="t-ale"></a>**ALE** | Annualized Loss Expectancy<br>年度預期損失 | 平均每年會賠多少，等於 SLE 乘 ARO | [3](planning/03-risk-and-continuity.md) | [NIST 詞彙表（ALE）](https://csrc.nist.gov/glossary/term/annualized_loss_expectancy) |
 | <a id="t-apt"></a>**APT** | Advanced Persistent Threat<br>進階持續性威脅 | 有組織、鎖定目標、長期潛伏的攻擊 | [9](defense/09-attacks-malware-analysis.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/advanced_persistent_threat) |
-| <a id="t-aro"></a>**ARO** | Annualized Rate of Occurrence<br>年發生率 | 平均一年發生幾次，可以是小數 | [3](planning/03-risk-and-continuity.md) | [NIST SP 800-30](https://csrc.nist.gov/pubs/sp/800/30/r1/final) |
+| <a id="t-aro"></a>**ARO** | Annualized Rate of Occurrence<br>年發生率 | 平均一年發生幾次，可以是小數 | [3](planning/03-risk-and-continuity.md) | [NIST 詞彙表（ALE）](https://csrc.nist.gov/glossary/term/annualized_loss_expectancy) |
 | <a id="t-att-ck"></a>**ATT&CK** | Adversarial Tactics, Techniques, and Common Knowledge<br>攻擊手法知識庫 | MITRE 整理的攻擊手法百科，每招都有編號 | [9](defense/09-attacks-malware-analysis.md) | [MITRE ATT&CK](https://attack.mitre.org/) |
 | <a id="t-bas"></a>**BAS** | Breach and Attack Simulation<br>入侵與攻擊模擬 | 用工具自動、安全地模擬攻擊，檢查防護有沒有效 | [6](planning/06-monitoring-incident-response.md)、[11](defense/11-pentest-code-review-health-check.md) | [MITRE ATT&CK](https://attack.mitre.org/) |
 | <a id="t-bcp"></a>**BCP** | Business Continuity Plan<br>營運持續計畫 | 出事時業務怎麼不中斷 | [3](planning/03-risk-and-continuity.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/business_continuity_plan) |
@@ -89,7 +89,7 @@
 | <a id="t-modbus"></a>**Modbus** | Modbus<br>工控通訊協定 | 1979 年就有的老協定，沒有鑑別也沒有加密 | [10](defense/10-ot-ics-security.md) | [Modbus 組織](https://www.modbus.org/) |
 | <a id="t-mtd"></a>**MTD** | Maximum Tolerable Downtime<br>最大可容忍中斷時間 | 最多能停多久 | [3](planning/03-risk-and-continuity.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/maximum_tolerable_downtime) |
 | <a id="t-mttd"></a>**MTTD** | Mean Time to Detect<br>平均偵測時間 | 平均多久才發現被打 | [6](planning/06-monitoring-incident-response.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/mean_time_to_detect) |
-| <a id="t-mttr"></a>**MTTR** | Mean Time to Respond / Recover<br>平均回應或修復時間 | 發現後平均多久處理好 | [6](planning/06-monitoring-incident-response.md) | [NIST SP 800-61](https://csrc.nist.gov/pubs/sp/800/61/r3/final) |
+| <a id="t-mttr"></a>**MTTR** | Mean Time to Respond / Recover<br>平均回應或修復時間 | 發現後平均多久處理好 | [6](planning/06-monitoring-incident-response.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/mean_time_to_recovery) |
 | <a id="t-nac"></a>**NAC** | Network Access Control<br>網路准入控制 | 設備要接上公司網路前，先檢查身分和健康狀況 | [1](planning/01-access-control-zero-trust.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/network_access_control) |
 | <a id="t-ndr"></a>**NDR** | Network Detection and Response<br>網路偵測與回應 | 看網路流量找異常 | [6](planning/06-monitoring-incident-response.md) | [NIST SP 800-94](https://csrc.nist.gov/pubs/sp/800/94/final) |
 | <a id="t-nist"></a>**NIST** | National Institute of Standards and Technology<br>美國國家標準與技術研究院 | 美國的標準機構，考題很常引用它的文件，編號多半是 SP 800 開頭 | [1](planning/01-access-control-zero-trust.md)、[3](planning/03-risk-and-continuity.md)、[6](planning/06-monitoring-incident-response.md) | [NIST](https://www.nist.gov/) |
@@ -124,7 +124,7 @@
 | <a id="t-sca"></a>**SCA** | Software Composition Analysis<br>軟體組成分析 | 掃描用到的第三方套件有沒有漏洞 | [4](planning/04-ai-security.md)、[5](planning/05-supply-chain-cloud-crypto.md)、[11](defense/11-pentest-code-review-health-check.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/software_composition_analysis) |
 | <a id="t-scada"></a>**SCADA** | Supervisory Control and Data Acquisition<br>監控與資料擷取系統 | 遠端監看和控制大範圍的設備，例如電網 | [10](defense/10-ot-ics-security.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/supervisory_control_and_data_acquisition) |
 | <a id="t-siem"></a>**SIEM** | Security Information and Event Management<br>資安資訊與事件管理 | 把所有系統的日誌收在一起，自動找出可疑的 | [6](planning/06-monitoring-incident-response.md) | [NIST 詞彙表](https://csrc.nist.gov/glossary/term/security_information_and_event_management_tool) |
-| <a id="t-sle"></a>**SLE** | Single Loss Expectancy<br>單次預期損失 | 出事一次會賠多少 | [3](planning/03-risk-and-continuity.md) | [NIST SP 800-30](https://csrc.nist.gov/pubs/sp/800/30/r1/final) |
+| <a id="t-sle"></a>**SLE** | Single Loss Expectancy<br>單次預期損失 | 出事一次會賠多少 | [3](planning/03-risk-and-continuity.md) | [NIST 詞彙表（ALE）](https://csrc.nist.gov/glossary/term/annualized_loss_expectancy) |
 | <a id="t-slsa"></a>**SLSA** | Supply-chain Levels for Software Artifacts<br>軟體製品供應鏈等級 | 念 salsa，評估軟體的「產線」可不可信 | [5](planning/05-supply-chain-cloud-crypto.md) | [SLSA](https://slsa.dev/) |
 | <a id="t-smb"></a>**SMB** | Server Message Block<br>伺服器訊息區塊協定 | Windows 檔案分享用的協定，走 445 埠 | [7](defense/07-network-system-operations.md)、[9](defense/09-attacks-malware-analysis.md) | [Microsoft 中文說明](https://learn.microsoft.com/zh-tw/windows-server/storage/file-server/file-server-smb-overview) |
 | <a id="t-soa"></a>**SoA** | Statement of Applicability<br>適用性聲明 | 列出選了哪些控制措施、沒選哪些、為什麼 | [2](planning/02-law-and-iso27001.md) | [ISO 27001](https://www.iso.org/standard/27001) |
