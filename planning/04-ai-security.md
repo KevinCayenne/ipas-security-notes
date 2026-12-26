@@ -30,7 +30,7 @@
 一個公司內部的 AI 客服，通常有這幾塊：
 
 ```mermaid
-flowchart LR
+flowchart TB
   U["使用者"] --> G["AI Gateway<br/>驗證、限流、過濾"]
   G --> A["應用程式<br/>系統提示詞"]
   A --> M["大型語言模型"]

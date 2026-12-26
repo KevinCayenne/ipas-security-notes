@@ -263,7 +263,7 @@ VPN 的問題是連上之後就被當成自己人。攻擊者偷到一組 VPN �
 ### 核心元件
 
 ```mermaid
-flowchart LR
+flowchart TB
   U["使用者與設備"] -->|"1 提出請求"| PEP["PEP 政策執行點"]
   PEP -->|"4 放行後才連得到"| R["應用程式與資料"]
   PEP -->|"2 詢問"| PDP
